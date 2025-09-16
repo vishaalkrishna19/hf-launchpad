@@ -1,0 +1,214 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap');
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  :root {
+    /* Core HappyFox Colors */
+    --background: 0 0% 100%;
+    --foreground: 0 0% 0%;
+    
+    --card: 0 0% 100%;
+    --card-foreground: 0 0% 0%;
+    
+    --popover: 0 0% 100%;
+    --popover-foreground: 0 0% 0%;
+    
+    /* HappyFox Orange Primary - #ff5a00 */
+    --primary: 18 100% 50%;
+    --primary-foreground: 0 0% 100%;
+    --primary-hover: 18 100% 45%;
+    
+    /* Secondary Grays */
+    --secondary: 0 0% 96%;
+    --secondary-foreground: 0 0% 20%;
+    
+    --muted: 0 0% 96%;
+    --muted-foreground: 0 0% 45%;
+    
+    --accent: 0 0% 96%;
+    --accent-foreground: 0 0% 20%;
+    
+    /* States */
+    --destructive: 0 84% 60%;
+    --destructive-foreground: 0 0% 100%;
+    
+    --success: 142 71% 45%;
+    --success-foreground: 0 0% 100%;
+    
+    --warning: 43 96% 56%;
+    --warning-foreground: 0 0% 0%;
+    
+    /* Borders & Inputs */
+    --border: 0 0% 90%;
+    --input: 0 0% 90%;
+    --ring: 18 100% 60%;
+    
+    /* Chart Colors */
+    --chart-1: 18 100% 50%;
+    --chart-2: 240 100% 60%;
+    --chart-3: 120 100% 40%;
+    --chart-4: 300 100% 60%;
+    --chart-5: 60 100% 50%;
+
+    --radius: 0.5rem;
+
+    /* Gradients */
+    --gradient-primary: linear-gradient(180deg, hsl(18 100% 50%) 0%, transparent 100%);
+    --gradient-chart: linear-gradient(135deg, hsl(18 100% 50%) 0%, hsl(240 100% 60%) 100%);
+
+    /* Sidebar Colors */
+    --sidebar: 0 0% 8%;
+    --sidebar-foreground: 0 0% 100%;
+    --sidebar-accent: 18 100% 50%;
+    --sidebar-border: 0 0% 15%;
+    
+    /* Enhanced Shadows */
+    --shadow-card: 0 2px 8px 0 rgb(0 0 0 / 0.1);
+    --shadow-elevated: 0 8px 25px -5px rgb(0 0 0 / 0.15);
+    --shadow-md: 0 6px 15px -3px rgb(0 0 0 / 0.12), 0 4px 6px -2px rgb(0 0 0 / 0.05);
+  }
+
+  .dark {
+    /* Dark Mode Core */
+    --background: 0 0% 0%;
+    --foreground: 0 0% 100%;
+    
+    --card: 0 0% 6%;
+    --card-foreground: 0 0% 100%;
+    
+    --popover: 0 0% 6%;
+    --popover-foreground: 0 0% 100%;
+    
+    /* Orange for Dark Mode - same as light mode */
+    --primary: 18 100% 50%;
+    --primary-foreground: 0 0% 100%;
+    --primary-hover: 18 100% 45%;
+    
+    /* Dark Secondary */
+    --secondary: 0 0% 10%;
+    --secondary-foreground: 0 0% 80%;
+    
+    --muted: 0 0% 10%;
+    --muted-foreground: 0 0% 65%;
+    
+    --accent: 0 0% 10%;
+    --accent-foreground: 0 0% 80%;
+    
+    /* Dark States */
+    --destructive: 0 84% 60%;
+    --destructive-foreground: 0 0% 100%;
+    
+    --success: 142 71% 45%;
+    --success-foreground: 0 0% 100%;
+    
+    --warning: 43 96% 56%;
+    --warning-foreground: 0 0% 0%;
+    
+    /* Dark Borders */
+    --border: 0 0% 15%;
+    --input: 0 0% 15%;
+    --ring: 18 100% 50%;
+    
+    /* Enhanced Shadows for Dark Mode */
+    --shadow-card: 0 2px 8px 0 rgb(255 255 255 / 0.1);
+    --shadow-elevated: 0 8px 25px -5px rgb(255 255 255 / 0.15);
+    --shadow-md: 0 6px 15px -3px rgb(255 255 255 / 0.12), 0 4px 6px -2px rgb(255 255 255 / 0.05);
+  }
+}
+
+@layer base {
+  * {
+    @apply border-border;
+  }
+  
+  body {
+    @apply bg-background text-foreground font-inter;
+    font-feature-settings: "rlig" 1, "calt" 1;
+    font-weight: 400;
+  }
+  
+  h1, h2, h3, h4, h5, h6 {
+    font-weight: 500;
+  }
+  
+  h1 { font-size: 24px; }
+  h2 { font-size: 20px; }
+  h3 { font-size: 18px; font-weight: 400; }
+  
+  /* Scroll Bar Styling */
+  ::-webkit-scrollbar {
+    width: 6px;
+  }
+  
+  ::-webkit-scrollbar-track {
+    @apply bg-muted;
+  }
+  
+  ::-webkit-scrollbar-thumb {
+    @apply bg-muted-foreground rounded-full;
+  }
+  
+  ::-webkit-scrollbar-thumb:hover {
+    @apply bg-primary;
+  }
+}
+
+@layer components {
+  /* HappyFox Component Styles */
+  .hf-card {
+    @apply bg-card text-card-foreground rounded-lg border shadow-sm;
+  }
+  
+  .hf-button-primary {
+    @apply bg-primary text-primary-foreground hover:bg-primary-hover rounded-md px-6 py-2.5 font-medium transition-all duration-200 transform hover:scale-[0.98] active:scale-95;
+  }
+  
+  .hf-button-secondary {
+    @apply bg-transparent text-primary border border-primary hover:bg-primary hover:text-primary-foreground rounded-md px-6 py-2.5 font-medium transition-all duration-200;
+  }
+  
+  .hf-input {
+    @apply w-full px-4 py-2.5 rounded-md border border-input bg-background text-foreground placeholder:text-muted-foreground focus:border-primary focus:ring-2 focus:ring-primary/20 transition-all duration-200;
+  }
+  
+  .hf-nav-item {
+    @apply px-4 py-2 rounded-md text-sidebar-foreground hover:text-sidebar-foreground hover:bg-sidebar-accent/10 transition-all duration-200;
+  }
+  
+  .hf-nav-item-active {
+    @apply px-4 py-2 rounded-md text-sidebar-foreground bg-sidebar-accent border-l-3 border-sidebar-accent;
+  }
+  
+  .hf-stat-card {
+    @apply hf-card p-6 hover:shadow-md transition-shadow duration-200;
+  }
+  
+  .hf-gradient-text {
+    @apply bg-gradient-to-r from-primary to-chart-2 bg-clip-text text-transparent;
+  }
+  
+  .hf-progress-step {
+    @apply w-10 h-10 rounded-full border-2 border-muted flex items-center justify-center text-sm font-medium transition-all duration-300;
+  }
+  
+  .hf-progress-step-active {
+    @apply w-10 h-10 rounded-full border-2 border-primary bg-primary text-primary-foreground flex items-center justify-center text-sm font-medium;
+  }
+  
+  .hf-progress-step-completed {
+    @apply w-10 h-10 rounded-full border-2 border-success bg-success text-success-foreground flex items-center justify-center text-sm font-medium;
+  }
+}
+
+@layer base {
+  * {
+    @apply border-border;
+  }
+
+  body {
+    @apply bg-background text-foreground;
+  }
+}

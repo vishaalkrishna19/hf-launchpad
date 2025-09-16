@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg width="27px" height="27px" viewBox="0 0 27 27" version="1.1" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink">
+    <title>Logo</title>
+    <defs>
+        <filter x="-13.8%" y="-13.9%" width="127.5%" height="155.4%" filterUnits="objectBoundingBox" id="filter-1">
+            <feOffset dx="0" dy="4" in="SourceAlpha" result="shadowOffsetOuter1"></feOffset>
+            <feColorMatrix values="0 0 0 0 0   0 0 0 0 0   0 0 0 0 0  0 0 0 0.09765625 0" type="matrix" in="shadowOffsetOuter1" result="shadowMatrixOuter1"></feColorMatrix>
+            <feMerge>
+                <feMergeNode in="shadowMatrixOuter1"></feMergeNode>
+                <feMergeNode in="SourceGraphic"></feMergeNode>
+            </feMerge>
+        </filter>
+    </defs>
+    <g id="Automate-Overview-Page" stroke="none" stroke-width="1" fill="none" fill-rule="evenodd">
+        <g id="Logo">
+            <rect id="Rectangle" fill="#FF5A00" x="0" y="0" width="26.0176991" height="26.0176991" rx="3"></rect>
+            <g id="Group" filter="url(#filter-1)" transform="translate(5.7367, 6.4479)" fill="#FFFFFF" fill-rule="nonzero">
+                <path d="M1.9796089,5.76449435 C2.28910404,5.76449435 2.59276109,5.67690391 2.85553242,5.50950714 L6.01861395,3.50265381 L1.57668523,0.26562313 C0.920701296,-0.213233885 0,0.2558739 0,1.06563239 L0,4.46424083 L0.825326731,5.28565642 C1.13482187,5.59320553 1.4739272,5.76054506 1.91189849,5.76054506 L1.9796089,5.76449435 Z" id="Path"></path>
+                <path d="M0.346488794,8.96857607 L4.89157621,12.8713208 L6.43321381,14.1950031 C6.79332482,14.50446 7.32083259,14.5141902 7.69261978,14.220187 L14.1667956,9.11452835 C14.404135,8.92583972 14.5443637,8.63965879 14.5443637,8.33592543 L14.5443637,0.993743737 C14.5443637,0.197607462 13.6509068,-0.275392383 12.9928814,0.174255098 L7.03274379,4.24246968 L3.48036079,6.4965261 C3.01903713,6.790453 2.49738653,6.93253229 1.9796089,6.93253229 C1.25745994,6.93253229 0.541129986,6.65419272 0,6.11500876 L0,8.21725573 C0,8.50725241 0.12653013,8.78179532 0.346488794,8.96857607 Z" id="Path"></path>
+            </g>
+        </g>
+    </g>
+</svg>
